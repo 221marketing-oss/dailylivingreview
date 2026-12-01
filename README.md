@@ -1,2 +1,0 @@
-# dailylivingreview
-Daily Living Review
